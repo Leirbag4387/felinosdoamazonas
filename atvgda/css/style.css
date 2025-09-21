@@ -1,0 +1,152 @@
+.logo {
+  width: 150px;
+  border-radius: 50%;
+  border: 2px solid black;
+}
+
+header{
+    background-image: url("../img/bcgd.jpg");
+    border: 2px solid black;
+    text-align: center;
+    background-size: cover;     /* faz a imagem cobrir toda a tela */
+    background-position: center;/* centraliza a imagem */
+    background-repeat: no-repeat; /* não repete a imagem */
+    padding: 1px;
+      margin-left: 2em;   /* margem à esquerda */
+  margin-right: 2em;  /* margem à direita */
+}
+
+ul {
+  display: flex;
+  list-style: none;
+  justify-content: center;
+  align-items: center;
+  gap: 170px;
+  height: 100px;
+  padding: 0;
+   margin-left: 2em;   /* margem à esquerda */
+  margin-right: 2em;  /* margem à direita */
+}
+
+ul li a {
+  color: black;             /* muda a cor do link */
+  text-decoration: none;    /* remove sublinhado */
+  font-size: 40px;
+   font-weight: bold;
+ 
+}
+
+ul li a:hover {
+  color: rgb(255, 255, 255);               /* muda a cor quando passa o mouse */
+  font-weight: bold;
+    margin-left: 2em;   /* margem à esquerda */
+  margin-right: 2em;  /* margem à direita */
+}
+
+h1{
+     text-align: center;
+     font-size: 70px;
+       margin-left: 2em;   /* margem à esquerda */
+  margin-right: 2em;  /* margem à direita */
+}
+
+
+h2{
+    font-size: 50px;
+}
+
+h3{
+    border: 5px solid black;
+     text-align: center;
+     font-size: x-large;
+       margin-left: 2em;   /* margem à esquerda */
+  margin-right: 2em;  /* margem à direita */
+     
+}
+
+p{
+    font-size: larger;
+}
+
+.sobre {
+  display: flex;             /* deixa os elementos lado a lado */
+  align-items: center;       /* centraliza verticalmente */
+  gap: 20px;                 /* espaço entre imagem e texto */
+  border: 5px solid black;
+}
+
+.sobre img {
+  width: 500px;              /* tamanho da imagem */
+  border-radius: 10px;       /* cantos arredondados, opcional */
+}
+
+.sobre .texto h4 {
+  margin: 0;                 /* remove espaçamento extra */
+  font-size: 80px;
+}
+
+.sobre .texto p {
+  margin: 5px 0 0 0;         /* pequeno espaçamento entre h4 e p */
+
+}
+p {
+  margin-left: 2em;   /* margem à esquerda */
+  margin-right: 2em;  /* margem à direita */
+}
+
+
+FOOTER{
+    text-align: center;
+}
+
+
+
+form label {
+  display: block;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1em;
+}
+
+form input:focus {
+  border-color: #007BFF;
+  outline: none;
+}
+
+form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #007BFF;
+  color: #fff;
+  font-size: 1em;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background-color: #0056b3;
+}
+
+.map-container {
+  width: 100%;
+  max-width: 800px;
+  margin: 30px auto; /* centraliza horizontalmente */
+  border-radius: 15px;
+  overflow: hidden; /* para arredondar os cantos do iframe */
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 400px; /* altura ajustável */
+  border: 0;
+}

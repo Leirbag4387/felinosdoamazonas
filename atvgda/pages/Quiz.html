@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guardiões da Amazônia</title>
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+<body>
+    <header>
+    
+   <a href="../index.html">
+        <img src="../img/logo.jpg" class="logo"  alt="logo">
+    </a>
+    
+    <h1>Felinos do Amazonas</h1>
+    <h2>Nesse site você vai conhecer alguns felinos da nossa floresta amazôniaca</h2>
+    <nav>
+        <ul>
+            <li><a href="./Biodiversidade.html">Biodiversidade</a></li>
+            <li><a href="./Participe.html">Participe</a></li>
+            <li><a href="./Mapa.html">Mapa</a></li>
+            <li><a href="./Quiz.html">Quiz</a></li>
+        </ul>
+    </nav>
+    </header>
+    <div class="quiz-container">
+    <h2>Quiz: Felinos do Amazonas</h2>
+    <form id="quizForm">
+
+      <!-- Pergunta 1 -->
+      <p>1. Qual é o nome científico da onça-pintada?</p>
+      <label><input type="radio" name="q1" value="0"> Panthera onca</label><br>
+      <label><input type="radio" name="q1" value="0"> Felis catus</label><br>
+      <label><input type="radio" name="q1" value="1"> Panthera leo</label><br>
+
+      <!-- Pergunta 2 -->
+      <p>2. Qual felino é conhecido como maracajá?</p>
+      <label><input type="radio" name="q2" value="1"> Leopardus wiedii</label><br>
+      <label><input type="radio" name="q2" value="0"> Puma concolor</label><br>
+      <label><input type="radio" name="q2" value="0"> Panthera onca</label><br>
+
+      <!-- Pergunta 3 -->
+      <p>3. Qual felino do Amazonas é chamado jaguarundi?</p>
+      <label><input type="radio" name="q3" value="1"> Herpailurus yagouaroundi</label><br>
+      <label><input type="radio" name="q3" value="0"> Leopardus pardalis</label><br>
+      <label><input type="radio" name="q3" value="0"> Panthera tigris</label><br>
+
+      <button type="button" onclick="calcularQuiz()">Enviar</button>
+    </form>
+
+    <div id="resultado"></div>
+  </div>
+
+  <script src="Quiz.html"></script>
+</body>
+
+    
+
+
+
+<footer>&copy;COPIA NÃO MALUKO! </footer>
